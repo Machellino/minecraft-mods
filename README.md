@@ -23,7 +23,7 @@ Descarga directa del instalador oficial:
 
 **¿Qué incluye y hace automáticamente?**
 - **Java 17 (Eclipse Adoptium)** incluido offline (instalación automática).
-- **Forge `1.20.1-47.3.0`** instalado en modo cliente sin ventanitas (`--installClient`).
+- **Forge `1.20.1-47.4.32`** instalado en modo cliente sin ventanitas (`--installClient`).
 - Instaladores originales de **Minecraft Original** y **TLauncher** (solo si aún no tienes launcher).
 - **Sincronización inteligente de mods (SHA-256):** descarga únicamente los mods nuevos o actualizados y respalda los antiguos en `mods_respaldo_*` sin borrar nada.
 - **Optimización automática de RAM (4–6 GB)** en tu perfil de Forge para evitar tirones y crasheos.
@@ -48,7 +48,7 @@ Para total tranquilidad de todos los jugadores, este es el detalle exacto de las
 | **Python 3.12 + CustomTkinter + PyInstaller** | Interfaz nativa de escritorio de *Mods Machello*. |
 | **Inno Setup 6 (Open Source)** | Empaquetador clásico de Windows con desinstalador estándar (no pide permisos de Administrador). |
 | **Eclipse Adoptium Temurin 17** | Runtime oficial y open-source de Java 17. |
-| **Minecraft Forge `1.20.1-47.3.0`** | Mod loader oficial descargado de `maven.minecraftforge.net`. |
+| **Minecraft Forge `1.20.1-47.4.32`** | Mod loader oficial descargado de `maven.minecraftforge.net`. |
 | **GitHub Releases (este repo)** | Alojamiento público de `.jar` de mods y releases del instalador. |
 | **Firebase Firestore (Solo lectura)** | Estado en vivo (`EN LÍNEA` / `APAGADO`), IP y lista de hashes SHA-256 de mods. No recopila datos personales. |
 | **Playit.gg** | Túnel seguro que corre únicamente en la PC del anfitrión para dar la dirección `.joinmc.link` sin abrir puertos ni pedir Hamachi/VPN a los amigos. |
