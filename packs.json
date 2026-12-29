@@ -515,27 +515,26 @@
     ]
   },
   {
+    "pack_id": "forge-1-8-9",
+    "title": "Test 1.8.9 (Forge)",
     "mc_version": "1.8.9",
+    "loader": "forge",
     "loader_version": "1.8.9-11.15.1.2318",
+    "loader_installer_url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.8.9-11.15.1.2318-1.8.9/forge-1.8.9-11.15.1.2318-1.8.9-installer.jar",
+    "java_version": 8,
+    "server_ip": "analyzing-untimed.tun.ply.gg:4042",
+    "status": "OFFLINE",
+    "players_online": 0,
+    "version_number": 2,
+    "changelog": "Perfil de prueba Minecraft 1.8.9 Forge con OptiFine.",
+    "updated_at": "2026-12-29T02:04:00.190406+00:00",
     "mods": [
       {
         "filename": "OptiFine_1.8.9_HD_U_M5.jar",
+        "sha256": "2739760a70fca6ae5c7dc817bcc6283f18f55e38fa23778da7f387a6b724b2c4",
         "size_bytes": 2585014,
-        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-8-9/OptiFine_1.8.9_HD_U_M5.jar",
-        "sha256": "2739760a70fca6ae5c7dc817bcc6283f18f55e38fa23778da7f387a6b724b2c4"
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-8-9/OptiFine_1.8.9_HD_U_M5.jar"
       }
-    ],
-    "players_online": 0,
-    "loader_installer_url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.8.9-11.15.1.2318-1.8.9/forge-1.8.9-11.15.1.2318-1.8.9-installer.jar",
-    "changelog": "Agregado OptiFine 1.8.9 HD U M5 (solo cliente).",
-    "java_version": 8,
-    "version_number": 2,
-    "status": "OFFLINE",
-    "pack_id": "forge-1-8-9",
-    "loader": "forge",
-    "server_ip": "analyzing-untimed.tun.ply.gg:4042",
-    "updated_at": "2026-12-28T20:26:48.189880+00:00",
-    "title": "Test 1.8.9 (Forge)",
-    "_doc_id": "forge-1-8-9"
+    ]
   }
 ]
