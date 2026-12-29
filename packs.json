@@ -10,9 +10,9 @@
     "server_ip": "analyzing-untimed.tun.ply.gg:4042",
     "status": "OFFLINE",
     "players_online": 0,
-    "version_number": 3,
+    "version_number": 4,
     "changelog": "Actualización publicada desde Mine Hosting (83 mods)",
-    "updated_at": "2026-12-29T21:22:12.394838+00:00",
+    "updated_at": "2026-12-29T21:51:52.981610+00:00",
     "mods": [
       {
         "filename": "alexsmobs-1.22.9.jar",
