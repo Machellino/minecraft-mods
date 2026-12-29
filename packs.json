@@ -1,0 +1,541 @@
+[
+  {
+    "pack_id": "forge-1-20-1",
+    "title": "Mods Machello",
+    "mc_version": "1.20.1",
+    "loader": "forge",
+    "loader_version": "1.20.1-47.4.32",
+    "loader_installer_url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.20.1-47.4.32/forge-1.20.1-47.4.32-installer.jar",
+    "java_version": 17,
+    "server_ip": "analyzing-untimed.tun.ply.gg:4042",
+    "status": "OFFLINE",
+    "players_online": 0,
+    "version_number": 2,
+    "changelog": "Paquete ampliado a 83 mods (+10 contenido + 21 FPS/Shaders/Mapas/JEI).",
+    "updated_at": "2026-12-29T02:04:00.190406+00:00",
+    "mods": [
+      {
+        "filename": "alexsmobs-1.22.9.jar",
+        "sha256": "16bc5bcc19db9029c24f951346ec71098e6f5b0afef96e61894a2e9407aad37c",
+        "size_bytes": 26350793,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/alexsmobs-1.22.9.jar"
+      },
+      {
+        "filename": "Apotheosis-1.20.1-7.4.8.jar",
+        "sha256": "5ed8c17cf62837bb649d1054e3e4fe93c4d9bdec98fe9f332e2637a260da30da",
+        "size_bytes": 2803994,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/Apotheosis-1.20.1-7.4.8.jar"
+      },
+      {
+        "filename": "ApothicAttributes-1.20.1-1.3.7.jar",
+        "sha256": "68487b11c0d4e2f67a85f2b04bf65e99ac15294f2923f4391f83e9542293187a",
+        "size_bytes": 227511,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/ApothicAttributes-1.20.1-1.3.7.jar"
+      },
+      {
+        "filename": "appleskin-forge-mc1.20.1-2.5.1.jar",
+        "sha256": "e12419e43e3babc810af289403c5cd96bd7f09809b389acc6bb2f122b4b2a426",
+        "size_bytes": 47428,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/appleskin-forge-mc1.20.1-2.5.1.jar"
+      },
+      {
+        "filename": "architectury-9.2.14-forge.jar",
+        "sha256": "218b471d0b8a1f6cda14cfc1beb9eeb0df54304500acc6c5613d9b88ec65d9af",
+        "size_bytes": 580602,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/architectury-9.2.14-forge.jar"
+      },
+      {
+        "filename": "artifacts-forge-9.5.20.jar",
+        "sha256": "d9e5413bab156b00896c780272ff00bc5dbdc7b3c8fb3ebc70696272b300afe4",
+        "size_bytes": 850972,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/artifacts-forge-9.5.20.jar"
+      },
+      {
+        "filename": "BadOptimizations-3.0.1-1.20.1.jar",
+        "sha256": "7df548380c3ee25108bb18b0d52354387ab1ec95808b85b3b478ed1c6d3279df",
+        "size_bytes": 444649,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/BadOptimizations-3.0.1-1.20.1.jar"
+      },
+      {
+        "filename": "balm-forge-1.20.1-7.3.44.jar",
+        "sha256": "c9dc421214fa3eccdcd5ad4d8974a422acef09396f5ee0f6250ae44cf5902810",
+        "size_bytes": 561741,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/balm-forge-1.20.1-7.3.44.jar"
+      },
+      {
+        "filename": "bettercombat-forge-1.9.0+1.20.1.jar",
+        "sha256": "49c69dccf2c641246b4e3deca81ebac21f0ee119e81fc713b838b8e33569eea1",
+        "size_bytes": 1054339,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/bettercombat-forge-1.9.0+1.20.1.jar"
+      },
+      {
+        "filename": "BiomesOPlenty-forge-1.20.1-19.0.0.96.jar",
+        "sha256": "84bbfe8fa25a453dae3a8e6c46e8e129f48f7d9df58e33bb7f3d28b90f591b3f",
+        "size_bytes": 22381010,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/BiomesOPlenty-forge-1.20.1-19.0.0.96.jar"
+      },
+      {
+        "filename": "chefs-delight-1.0.5-forge-1.20.1.jar",
+        "sha256": "18742969bb3efdc2ed67bb8b5915453a38c9b7a477abce38afa915729a76723f",
+        "size_bytes": 104288,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/chefs-delight-1.0.5-forge-1.20.1.jar"
+      },
+      {
+        "filename": "chloride-FORGE-mc1.20.1-v2.0.3.jar",
+        "sha256": "8a97ba9c20472f3a73cbb91aa6cc5ab6daba383429bd0b633fa45c4206971b41",
+        "size_bytes": 1146060,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/chloride-FORGE-mc1.20.1-v2.0.3.jar"
+      },
+      {
+        "filename": "citadel-2.6.3-1.20.1.jar",
+        "sha256": "56c7ab87348a5292583aac787b6cf11b5193e77f02af1d17ea75a96f8640b3ce",
+        "size_bytes": 3185275,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/citadel-2.6.3-1.20.1.jar"
+      },
+      {
+        "filename": "cloth-config-11.1.165-forge.jar",
+        "sha256": "fa3ffb5129951f8ad5066fe3f2a9003b491e2f82c5aae2094045f4b65421c4fc",
+        "size_bytes": 1182234,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/cloth-config-11.1.165-forge.jar"
+      },
+      {
+        "filename": "colorwheel-forge-1.3.3+mc1.20.1.jar",
+        "sha256": "72f000a6b417855b597da68220eeaa959470e8c8f3f07bb23f4cadd27155013b",
+        "size_bytes": 1143108,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/colorwheel-forge-1.3.3+mc1.20.1.jar"
+      },
+      {
+        "filename": "cookingforblockheads-forge-1.20.1-16.0.17.jar",
+        "sha256": "3fc2f53d1e742e316110636f89dbff3225f9294ebbff78734a638b8a0e6dc69f",
+        "size_bytes": 842406,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/cookingforblockheads-forge-1.20.1-16.0.17.jar"
+      },
+      {
+        "filename": "create-1.20.1-6.0.8.jar",
+        "sha256": "6fbb910c367dbce8e4fc7e5bf64b6edd4de980906ed00af8e47e4af843c0d9b0",
+        "size_bytes": 19170905,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/create-1.20.1-6.0.8.jar"
+      },
+      {
+        "filename": "create_central_kitchen-1.20.1-for-create-6.0.8-1.5.1.jar",
+        "sha256": "133492121aaf465c3ac965ecbf22586f6f6056a7ff066a54f74b68bff9b5bff4",
+        "size_bytes": 1499795,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/create_central_kitchen-1.20.1-for-create-6.0.8-1.5.1.jar"
+      },
+      {
+        "filename": "crittersandcompanions-forge-1.20.1-2.7.2.jar",
+        "sha256": "7a3c8435338cb450a987628f371524652882ed05ff6ac848a4398d9ac0363983",
+        "size_bytes": 2113043,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/crittersandcompanions-forge-1.20.1-2.7.2.jar"
+      },
+      {
+        "filename": "cuisinedelight-1.1.20.jar",
+        "sha256": "e3e8874423da31f89c6643ab65f7bc96561538b98af05004f99f36fe8c7b467d",
+        "size_bytes": 865247,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/cuisinedelight-1.1.20.jar"
+      },
+      {
+        "filename": "curios-forge-5.14.1+1.20.1.jar",
+        "sha256": "1e817919a35b37cf30524aaec73f0ca5130452f23f168f844854df282eb8e51f",
+        "size_bytes": 398066,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/curios-forge-5.14.1+1.20.1.jar"
+      },
+      {
+        "filename": "dungeons-and-taverns-3.0.3.f.jar",
+        "sha256": "251b531ff2882c61a4c2eba3bd7b1683aa22b6c2d459e27bfde04a2948c99e1e",
+        "size_bytes": 13161907,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/dungeons-and-taverns-3.0.3.f.jar"
+      },
+      {
+        "filename": "DungeonsArise-1.20.x-2.1.58-release.jar",
+        "sha256": "f8f1254dbe7ed7c1d5403f20361a36f0d0587c82b71313e3f427c7f1ce7c8a90",
+        "size_bytes": 8762342,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/DungeonsArise-1.20.x-2.1.58-release.jar"
+      },
+      {
+        "filename": "embeddium-0.3.31+mc1.20.1.jar",
+        "sha256": "eed3d1325f2acc2fd4e69bb495e5ccb91d962126ac5330f0582ebc2a3daf47fb",
+        "size_bytes": 1320675,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/embeddium-0.3.31+mc1.20.1.jar"
+      },
+      {
+        "filename": "ends_delight-2.6.1+forge.1.20.1.jar",
+        "sha256": "1729543f252d02aef7a9a0f685d05426c5f3abc1ae4e3b0a673ff1cb27ebf8c8",
+        "size_bytes": 264014,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/ends_delight-2.6.1+forge.1.20.1.jar"
+      },
+      {
+        "filename": "entityculling-forge-1.12.3-mc1.20.1.jar",
+        "sha256": "6e2e5bee12bca8295cfbe944dded983ce8f328125f28714b116c51ad309f428d",
+        "size_bytes": 1532642,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/entityculling-forge-1.12.3-mc1.20.1.jar"
+      },
+      {
+        "filename": "FarmersDelight-1.20.1-1.3.4.jar",
+        "sha256": "34f03eb671ea1ca579b00c98e4541404cb96d1a292014aed9cc5eb45ad8afbce",
+        "size_bytes": 3311051,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/FarmersDelight-1.20.1-1.3.4.jar"
+      },
+      {
+        "filename": "ferritecore-6.0.1-forge.jar",
+        "sha256": "9c2c9396a49e796d88497758caa4637d2bcbb433c318e2dd9cebcffbaf0f6c54",
+        "size_bytes": 123034,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/ferritecore-6.0.1-forge.jar"
+      },
+      {
+        "filename": "functionalstorage-1.20.1-1.2.14.jar",
+        "sha256": "b627f558ae16352ca4988834c5397d10b9de8541188ff0d99121fff0f5ecf5f7",
+        "size_bytes": 688625,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/functionalstorage-1.20.1-1.2.14.jar"
+      },
+      {
+        "filename": "fusion-1.3.20-forge-mc1.20.1.jar",
+        "sha256": "1b43db9db6598b9bb88aa67e7fdfac182f4da3ffacc18b3c9d6cf9185c1c334b",
+        "size_bytes": 1159206,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/fusion-1.3.20-forge-mc1.20.1.jar"
+      },
+      {
+        "filename": "fzzy_config-0.7.7+1.20.1+forge.jar",
+        "sha256": "c4acf6fd3ce66ff28050dd9fdbff25c407f98a4911311ff3f59d651acccc9575",
+        "size_bytes": 2397175,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/fzzy_config-0.7.7+1.20.1+forge.jar"
+      },
+      {
+        "filename": "geckolib-forge-1.20.1-4.8.6.jar",
+        "sha256": "6a7b96faf47ff6f925a0934795a3a61fca098fb82881f5be5b48bb6e18ab4019",
+        "size_bytes": 1045192,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/geckolib-forge-1.20.1-4.8.6.jar"
+      },
+      {
+        "filename": "GlitchCore-forge-1.20.1-0.0.1.1.jar",
+        "sha256": "dedd857b1ee356f002471ec97a2174c7d193d6d1aede60782d0bbe2c241b2a7f",
+        "size_bytes": 87551,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/GlitchCore-forge-1.20.1-0.0.1.1.jar"
+      },
+      {
+        "filename": "iceandfire-2.1.13-1.20.1-beta-5.jar",
+        "sha256": "2b80245fc9b7d6fdc61d71f9892f4c6114eb7f303f65634845aaab25f84d1e82",
+        "size_bytes": 21854126,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/iceandfire-2.1.13-1.20.1-beta-5.jar"
+      },
+      {
+        "filename": "ImmediatelyFast-Forge-1.5.7+1.20.4.jar",
+        "sha256": "ec9edc5963699961a325b13e3465adc8558ed836ac2138a8aee20dc508f36fac",
+        "size_bytes": 530940,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/ImmediatelyFast-Forge-1.5.7+1.20.4.jar"
+      },
+      {
+        "filename": "immersive_armors-1.7.3+1.20.1-forge.jar",
+        "sha256": "636dfd06a6d82d08ba2ac1897d746193e37edcf56214c8a201760566a64e072f",
+        "size_bytes": 1254181,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/immersive_armors-1.7.3+1.20.1-forge.jar"
+      },
+      {
+        "filename": "ironchest-1.20.1-14.4.4.jar",
+        "sha256": "6bc75f288d2e8158d2e23c6881a1b341a894c38bab129ca0f20db6abd59d373f",
+        "size_bytes": 311290,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/ironchest-1.20.1-14.4.4.jar"
+      },
+      {
+        "filename": "irons_lib-1.20.1-2.5.0.jar",
+        "sha256": "7b2e15ab14e7b17a45ed77600ff2cede5c132f00c1cddc1a46368f7b17043968",
+        "size_bytes": 1178616,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/irons_lib-1.20.1-2.5.0.jar"
+      },
+      {
+        "filename": "irons_spellbooks-1.20.1-3.16.5.jar",
+        "sha256": "8303c91e1c4f0844dd7c421fe558dc18c6ef26470c30d4c8692bd03f12c3371a",
+        "size_bytes": 15771537,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/irons_spellbooks-1.20.1-3.16.5.jar"
+      },
+      {
+        "filename": "Jade-1.20.1-Forge-11.13.4.jar",
+        "sha256": "4b9c7ca7794e728d003fb94b2e579a5bde6ec9cc3c2f965e1209876baab423d3",
+        "size_bytes": 553523,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/Jade-1.20.1-Forge-11.13.4.jar"
+      },
+      {
+        "filename": "jei-1.20.1-forge-15.75.0.244.jar",
+        "sha256": "55bcbee33cae77741b98f5a62a9e2085bf12a76565f0b4d035cab635fd01445c",
+        "size_bytes": 6629966,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/jei-1.20.1-forge-15.75.0.244.jar"
+      },
+      {
+        "filename": "justzoom_forge_3.1.0_MC_1.20.1.jar",
+        "sha256": "2ff10338b7d706c379b40040265b15c7c5a530a42df4fadc5e7e5d28ffabca26",
+        "size_bytes": 355850,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/justzoom_forge_3.1.0_MC_1.20.1.jar"
+      },
+      {
+        "filename": "kaleidoscope_chinesefood-1.2.2-1.20.1-all.jar",
+        "sha256": "f6437e26396100d5c622d1428c9a1d5e59551c62287136ffc083ea25ce98cfba",
+        "size_bytes": 5672505,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/kaleidoscope_chinesefood-1.2.2-1.20.1-all.jar"
+      },
+      {
+        "filename": "kaleidoscopecookery-1.8.0-forge+mc1.20.1.jar",
+        "sha256": "38b81a5eaa3565aa8dea4ef012c10046843fe2c339e6077d115edefbee3abd50",
+        "size_bytes": 4001414,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/kaleidoscopecookery-1.8.0-forge+mc1.20.1.jar"
+      },
+      {
+        "filename": "konkrete_forge_1.8.0_MC_1.20-1.20.1.jar",
+        "sha256": "e78686b92c3761ec26eb9d3c53efdd3d6ca77981cbd3723995e1163b7103ae0b",
+        "size_bytes": 625185,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/konkrete_forge_1.8.0_MC_1.20-1.20.1.jar"
+      },
+      {
+        "filename": "kotlinforforge-4.13.0-all.jar",
+        "sha256": "519df112f1341b6d715c53a86700ce9ae448b6ce48ca9f5b67c470344d9d3e5e",
+        "size_bytes": 8131545,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/kotlinforforge-4.13.0-all.jar"
+      },
+      {
+        "filename": "L_Enders_Cataclysm-3.31.jar",
+        "sha256": "c29dcf940168208517b72f2d9965828b106a6b94cbea55d5001558c69a27b362",
+        "size_bytes": 73916104,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/L_Enders_Cataclysm-3.31.jar"
+      },
+      {
+        "filename": "letsdo-farm_and_charm-forge-1.0.14.jar",
+        "sha256": "2311790589a58678640cb788de13bebd40efe3ed92f03e82a8fa871850a382eb",
+        "size_bytes": 2328624,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/letsdo-farm_and_charm-forge-1.0.14.jar"
+      },
+      {
+        "filename": "lionfishapi-3.0.jar",
+        "sha256": "d2fdaf7e9bc53fde7da4a86ab17018a3ed6c16fc2d46de5054e5a83e2bef7871",
+        "size_bytes": 101931,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/lionfishapi-3.0.jar"
+      },
+      {
+        "filename": "lootr-forge-1.20-0.7.35.94.jar",
+        "sha256": "01200ee5889e6bcc3c5fa8f32b7b49a4bd58e653699eeb655c6f2dd314e3ce51",
+        "size_bytes": 463485,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/lootr-forge-1.20-0.7.35.94.jar"
+      },
+      {
+        "filename": "mcw-furniture-3.4.1-mc1.20.1forge.jar",
+        "sha256": "9f068315ac5ae7c4b76a6ac0679cde9be59d5cbf37488a477f13b95fe1cbc37d",
+        "size_bytes": 2174615,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/mcw-furniture-3.4.1-mc1.20.1forge.jar"
+      },
+      {
+        "filename": "mezz_config-1.20.1-forge-0.7.6.jar",
+        "sha256": "672d61c88330b11a1372061cec947bd2a28237e0a6acab1255d44659bc3f79c1",
+        "size_bytes": 386918,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/mezz_config-1.20.1-forge-0.7.6.jar"
+      },
+      {
+        "filename": "modernfix-forge-5.29.1+mc1.20.1.jar",
+        "sha256": "947e22f5012cdf8c94b0793f1fdaaac5e86ad8585611a6f114699536d7bee306",
+        "size_bytes": 1047385,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/modernfix-forge-5.29.1+mc1.20.1.jar"
+      },
+      {
+        "filename": "naturalist-2.0.9-forge-1.20.1.jar",
+        "sha256": "b721713241003bf48ffde307a57e4c8572f48df3dcac08ffe7baacc919748fc2",
+        "size_bytes": 11420588,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/naturalist-2.0.9-forge-1.20.1.jar"
+      },
+      {
+        "filename": "Neat-1.20.1-41-FORGE.jar",
+        "sha256": "c850ba870e044f0e18d1dee236dc5863e9ad3b38a70c0741c72813776d35c11e",
+        "size_bytes": 30595,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/Neat-1.20.1-41-FORGE.jar"
+      },
+      {
+        "filename": "nethersdelight-1.20.1-4.0.jar",
+        "sha256": "28b072bc5c09ee889468546676c9bf0268eaa415865704bbeeb33f6a37005a30",
+        "size_bytes": 366047,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/nethersdelight-1.20.1-4.0.jar"
+      },
+      {
+        "filename": "oculus-mc1.20.1-1.8.0.jar",
+        "sha256": "0945df0cba0f62b3901dd80c3268e5311b770ece78c78037a45db12ac0425fef",
+        "size_bytes": 2851119,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/oculus-mc1.20.1-1.8.0.jar"
+      },
+      {
+        "filename": "particle_core-0.3.3+1.20.1+forge.jar",
+        "sha256": "bd4023e4618333f3e6020a7d6f4db3ae7e8fe41b39a43f47e6a1da4fbd80bc1b",
+        "size_bytes": 773448,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/particle_core-0.3.3+1.20.1+forge.jar"
+      },
+      {
+        "filename": "Patchouli-1.20.1-85-FORGE.jar",
+        "sha256": "05f7b5d52f6b8f0fd7f8b4822fa07a192d1394d83a264309c9d221d6d4fd21c5",
+        "size_bytes": 642732,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/Patchouli-1.20.1-85-FORGE.jar"
+      },
+      {
+        "filename": "Placebo-1.20.1-8.6.3.jar",
+        "sha256": "1cdf906cfbcbb5e5be2ef1bb721f79a24b01bd2ac559c8cdbfb7693f62421571",
+        "size_bytes": 282474,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/Placebo-1.20.1-8.6.3.jar"
+      },
+      {
+        "filename": "player-animation-lib-forge-1.0.2-rc1+1.20.jar",
+        "sha256": "90d9965cb9efdbda29fdc5610be3914cf7008bf5c392ff34f7ab25f96a852691",
+        "size_bytes": 181437,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/player-animation-lib-forge-1.0.2-rc1+1.20.jar"
+      },
+      {
+        "filename": "rusticdelight-forge-1.20.1-1.7.0.jar",
+        "sha256": "43786263003824cb8d042037edcd7639b44e30819a5f585c42de294d3d7da80b",
+        "size_bytes": 1069222,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/rusticdelight-forge-1.20.1-1.7.0.jar"
+      },
+      {
+        "filename": "servercore-forge-1.5.2+1.20.1.jar",
+        "sha256": "d9ad4f456b6c36bac17a71cd12935fdccae69ca1e1fcd33857210758cb58e586",
+        "size_bytes": 1508496,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/servercore-forge-1.5.2+1.20.1.jar"
+      },
+      {
+        "filename": "simplyswords-forge-neoforge-1.70.2-1.20.1.jar",
+        "sha256": "642e385ffda914f1b9411f0a457fe5fb5e05aa160dc44392dec9a549c2bcec21",
+        "size_bytes": 15765792,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/simplyswords-forge-neoforge-1.70.2-1.20.1.jar"
+      },
+      {
+        "filename": "SimplyTooltips-forge-0.1.5-1.20.1.jar",
+        "sha256": "a50357b4982132522f48afc6fa625c453359390f8180e4c72f6288ecd46dee3c",
+        "size_bytes": 5418741,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/SimplyTooltips-forge-0.1.5-1.20.1.jar"
+      },
+      {
+        "filename": "sodium_dynamic_lights-2.0.2+1.20.1-forge.jar",
+        "sha256": "dd03e7598e2c72bf4ecb26fa58b1795c3b435f207bc1392dd3aaf31d5fba7c9e",
+        "size_bytes": 517683,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/sodium_dynamic_lights-2.0.2+1.20.1-forge.jar"
+      },
+      {
+        "filename": "sodium_options_api-2.2.1+1.20.1-forge.jar",
+        "sha256": "85bb04d0b9fdcef1b3dd414bec043814d28750c78d8ee7b302119f8d8f0687f4",
+        "size_bytes": 725795,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/sodium_options_api-2.2.1+1.20.1-forge.jar"
+      },
+      {
+        "filename": "sophisticatedbackpacks-1.20.1-3.26.27.2293.jar",
+        "sha256": "fd19ca401964a94ba0e8091fb41d12794349f4d58bdcbe0330a49cc5085298d5",
+        "size_bytes": 1350084,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/sophisticatedbackpacks-1.20.1-3.26.27.2293.jar"
+      },
+      {
+        "filename": "sophisticatedcore-1.20.1-1.5.51.2549.jar",
+        "sha256": "2c71ac705299ea1aab49e7b8e68cb9110e5b15baf934e6d27b8d64320cead531",
+        "size_bytes": 1818318,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/sophisticatedcore-1.20.1-1.5.51.2549.jar"
+      },
+      {
+        "filename": "sophisticatedstorage-1.20.1-1.5.33.2294.jar",
+        "sha256": "19d6f8f175ecec1cef6717ef9f9dd1f657cbedee5adbc3bcf0731df875dae195",
+        "size_bytes": 2141590,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/sophisticatedstorage-1.20.1-1.5.33.2294.jar"
+      },
+      {
+        "filename": "storagedelight-26.07.01-1.20-forge.jar",
+        "sha256": "f35b7b34a61362836396d8734cee3bbab3fd3c19b9632d4c4fb4fd40882987d4",
+        "size_bytes": 811734,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/storagedelight-26.07.01-1.20-forge.jar"
+      },
+      {
+        "filename": "TerraBlender-forge-1.20.1-3.0.1.11.jar",
+        "sha256": "63da472e55998162159ef3038ee9561bf5c23a4430e4155301cbecbf65d1e80a",
+        "size_bytes": 107575,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/TerraBlender-forge-1.20.1-3.0.1.11.jar"
+      },
+      {
+        "filename": "Terralith_1.20.x_v2.5.4.jar",
+        "sha256": "8f65f309d8f2723754bf4b60c7b5763d3ab6ed04b01c172109ba6564e981b95f",
+        "size_bytes": 3156901,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/Terralith_1.20.x_v2.5.4.jar"
+      },
+      {
+        "filename": "titanium-1.20.1-3.8.37.jar",
+        "sha256": "e71e6400cb2e6b137d7c319ef58912c8e3bf652e74c1b8221160a85649b8ec5f",
+        "size_bytes": 622121,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/titanium-1.20.1-3.8.37.jar"
+      },
+      {
+        "filename": "toms_storage-1.20-1.7.1.jar",
+        "sha256": "08552be86f960111e501227707dc089c91b8a55f6c1be09baee188338576ff9b",
+        "size_bytes": 520148,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/toms_storage-1.20-1.7.1.jar"
+      },
+      {
+        "filename": "txnilib-2.1.0+1.20.1-forge.jar",
+        "sha256": "e84b7687721f2bec7c89e858b175ac8b27c1c3d221f07bda426eeb05a194407f",
+        "size_bytes": 719549,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/txnilib-2.1.0+1.20.1-forge.jar"
+      },
+      {
+        "filename": "ubesdelight-forge-1.20.1-0.4.16.jar",
+        "sha256": "d8f059c00b601d13a27f713d45e8f5bfd81cab49c744b4d44ae6bbfdd28f3d0d",
+        "size_bytes": 1117148,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/ubesdelight-forge-1.20.1-0.4.16.jar"
+      },
+      {
+        "filename": "waystones-forge-1.20.1-14.1.21.jar",
+        "sha256": "fd6fe3c645328ea7be5bc6723d02c881e34650e0cbd4527ba59e42fa4cbe3c80",
+        "size_bytes": 536782,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/waystones-forge-1.20.1-14.1.21.jar"
+      },
+      {
+        "filename": "xaerominimap-forge-1.20.1-26.6.0.jar",
+        "sha256": "9b39cd06094d7631c8614d172d0ba8399c71c981530af417f12a7909fcb855bd",
+        "size_bytes": 2196194,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/xaerominimap-forge-1.20.1-26.6.0.jar"
+      },
+      {
+        "filename": "xaeroworldmap-forge-1.20.1-1.47.0.jar",
+        "sha256": "88c6d844163c95a94d92bc6d87d9011cc840bd6207c3099a81b113d4450a3f6b",
+        "size_bytes": 1429424,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/xaeroworldmap-forge-1.20.1-1.47.0.jar"
+      },
+      {
+        "filename": "yet_another_config_lib_v3-3.6.6+1.20.1-forge.jar",
+        "sha256": "bd05da3d9df29b914165583f1c6dfd918a138996447ff32c0418329824027a8f",
+        "size_bytes": 1105891,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/yet_another_config_lib_v3-3.6.6+1.20.1-forge.jar"
+      },
+      {
+        "filename": "YungsApi-1.20-Forge-4.0.6.jar",
+        "sha256": "101c30d01d0cf9d86190f578eb1e43bd06b64092e95662a00ef52946f472c7b1",
+        "size_bytes": 370524,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/YungsApi-1.20-Forge-4.0.6.jar"
+      },
+      {
+        "filename": "YungsBetterDungeons-1.20-Forge-4.0.4.jar",
+        "sha256": "93c24e4075c51da0866f3fc92322bdb60e590ac2cd78dce275460839c54c36f5",
+        "size_bytes": 792381,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-20-1/YungsBetterDungeons-1.20-Forge-4.0.4.jar"
+      }
+    ]
+  },
+  {
+    "mc_version": "1.8.9",
+    "loader_version": "1.8.9-11.15.1.2318",
+    "mods": [
+      {
+        "filename": "OptiFine_1.8.9_HD_U_M5.jar",
+        "size_bytes": 2585014,
+        "download_url": "https://github.com/Machellino/minecraft-mods/releases/download/mods-forge-1-8-9/OptiFine_1.8.9_HD_U_M5.jar",
+        "sha256": "2739760a70fca6ae5c7dc817bcc6283f18f55e38fa23778da7f387a6b724b2c4"
+      }
+    ],
+    "players_online": 0,
+    "loader_installer_url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.8.9-11.15.1.2318-1.8.9/forge-1.8.9-11.15.1.2318-1.8.9-installer.jar",
+    "changelog": "Agregado OptiFine 1.8.9 HD U M5 (solo cliente).",
+    "java_version": 8,
+    "version_number": 2,
+    "status": "OFFLINE",
+    "pack_id": "forge-1-8-9",
+    "loader": "forge",
+    "server_ip": "analyzing-untimed.tun.ply.gg:4042",
+    "updated_at": "2026-12-28T20:26:48.189880+00:00",
+    "title": "Test 1.8.9 (Forge)",
+    "_doc_id": "forge-1-8-9"
+  }
+]
